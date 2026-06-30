@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.Python
+build/
+dist/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project data (regeneratable via pipeline — not committed)
+data/raw/
+data/processed/
+data/reports/
+networks/
+features/
+anomaly_detection/
+evaluation/
+robustness/
+
+# Word/report documents (exclude unless you choose to publish the dissertation itself)
+report/
+
+# Logs
+*.log
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env

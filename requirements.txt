@@ -1,0 +1,33 @@
+# Dissertation Project: Detecting Market Anomalies Using Graph-Based ML
+# Python 3.10+ required
+# Install: pip install -r requirements.txt
+
+# Data collection
+yfinance>=0.2.31
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=4.9.0
+
+# Core numerical / data
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+pyarrow>=12.0.0          # Parquet support
+
+# Network analysis
+networkx>=3.1
+python-louvain>=0.16     # Community detection (imports as 'community')
+
+# Anomaly detection
+scikit-learn>=1.3.0
+pyod>=1.1.0
+
+# Change point detection
+ruptures>=1.1.8
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Logging and utilities
+tqdm>=4.65.0             # Progress bars
