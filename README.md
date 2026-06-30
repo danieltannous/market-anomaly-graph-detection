@@ -3,7 +3,7 @@
 **BSc Computer Science Dissertation — CM3203 (40 Credits)**
 **Cardiff University, School of Computer Science and Informatics**
 
-**Author:** Daniel Tannous (23052973)
+**Author:** Daniel Tannous
 **Supervisor:** Dr. Walter Colombo
 **Date:** 2026
 
